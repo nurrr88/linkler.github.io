@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title>LİNKLER SİTESİ </title> 
+    <style>
+        /* Tüm sayfa için temel ayarlar */
+        body {
+            /* İstenilen Yeşil Arka Plan Rengi */
+            background-color: #2E8B57; 
+            /* Metinlerin yeşil üzerinde okunabilmesi için açık renk yazı */
+            color: #f0f0f0;
+            /* Daha güzel ve modern bir yazı tipi ailesi */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Satırlar arası boşlukları açarak okumayı kolaylaştırma */
+            line-height: 1.6;
+            /* Kenarlardan biraz boşluk bırakma */
+            padding: 20px;
+        }
+
+        /* Başlıklar için özel stiller (h1, h2, h4) */
+        h1, h2, h4 {
+            color: #ffffff; /* Başlıklar tam beyaz olsun */
+            letter-spacing: 1px; /* Harf aralıklarını biraz açalım */
+            margin-top: 25px; /* Başlıkların üstüne boşluk */
+        }
+        
+        h1 {
+            text-transform: uppercase; /* Ana başlık büyük harf olsun */
+            border-bottom: 2px solid #1e5b39; /* Altına ince bir çizgi */
+            padding-bottom: 10px;
+        }
+
+        /* Linkler (a etiketleri) için stiller */
+        a {
+            color: #FFD700; /* Linkler altın sarısı olsun ki dikkat çeksin */
+            text-decoration: none; /* Altındaki çizgiyi kaldıralım */
+            font-weight: bold; /* Linkler biraz kalın olsun */
+            transition: color 0.3s ease; /* Üzerine gelince yumuşak renk geçişi */
+        }
+
+        /* Fare ile linkin üzerine gelindiğinde */
+        a:hover {
+            color: #ff4500; /* Rengi turuncuya dönsün */
+            text-decoration: underline; /* Altı çizili olsun */
+        }
+
+        /* Listeler için ayarlar */
+        ol, ul {
+            background-color: rgba(0, 0, 0, 0.2); /* Listelerin arkasına hafif koyu bir şeffaflık */
+            padding: 20px 40px;
+            border-radius: 8px; /* Köşeleri yuvarlatma */
+        }
+        
+        li {
+            margin-bottom: 10px; /* Liste maddeleri arasına boşluk */
+        }
+
+        /* Kod örneklerini gösterdiğiniz ‹ › kısımları için özel vurgu */
+        p:contains("‹") {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace; /* Kod gibi görünmesi için daktilo fontu */
+        }
+    </style>
+        </head>
+    <body>
+   <h1>HTML Link Ekleme</h1>
+   <h2>SİTE DIŞI LİNL EKLEME NASIL YAPILIR?</h2>
+   <p>Link tagı; diğer html ögelerinde olduğu gibi, açma ve kapama şeklindedir.</p><br>
+   <p> Htmlde site linki eklenirken li tagı açılır ve kapatılır atrdından a  href yazılır sonra çift tırnak içerisine eklenmek istenen sitenin http iki nokta sılaş işareti içinde 
+   eklencek olan sitenin aderesi yazılır ÖRENEĞİN: li a href="http:www.NURÖDEV.com."  </p>
+    <p>Sonra kapama tagı eklenir ve ardından linkin görünen adı yazılır. Son kapama tagı eklenir.</p>
+  <p> ‹ li › yazdıktan sonra ‹a href=  "" tırnak işaretinin içine yazılacak olan siteninn linki yazılır ardından ‹/a› yazılır. </p>
+   <p> ÖRNEĞİN: ‹ a href="http:www.NURÖDEV.com"› NURÖDEV ‹/a› </p><br>
+   Site dışı link eklenmiş hali aşağıdaki gibidir:<br>
+    </html>
+    <ol> 
+    <li> <a href="http:www.google.com">GOOGLE </a> </li>
+    <li> <a href="http:www.youtube.com"> YOUTUBE</a> </li>
+    <li> <a href="http:www.yandex.com">YANDEX</a> </li>
+    <li> <a href="http:www.trendyol.com">TRENDYOL</a> </li>
+    <li> <a href="http:www.spotify.com">SPOTİFY</a> </li>
+    </ol>
+    <h1>SİTE İÇİ LİNKE NASIL GİDİLİR?</h1>
+    <p>Site içi link ekleme işlemi site dışı link ekleme işlemine benzer. Sadece linkin adresi aynı siteden bir sayfa olur.</p> 
+    <p>ÖRNEĞİN: ‹ a href="hmtllink.html"› ANA SAYFA ‹/a› </p>
+    <p>Yukarıdaki örnekte htmllink.html dosyasına site içi link eklenmiştir.</p>
+    Site içi link eklenmiş hali aşağıdaki gibidir:<br>  
+   
+    <ul>
+      <li><a href='index.html'>ana sayfa</a></li>
+      <li> <a href='index2.html'>SİTE İKİ </a> </li>
+      <li> <a href='index3.html'>SİTE ÜÇ</a> </li>
+      <li> <a href='index4.html'>SİTE DÖRT</a> </li>
+      <li> <a href='index5.html'>SİTE BEŞ</a> </li>
+    </ul>
+    <P>HTML (Hypertext Markup Language), web sayfalarını oluşturmak için kullanılan standart bir işaretleme dilidir. Web tarayıcıları, HTML belgesini okuyarak ve bu belgeye göre içeriği düzenleyerek, web sayfalarını görüntüler.
+metin ve medya içeriğini yapılandırmak, bağlamak ve düzenlemek için etiketler kullanır. Bu etiketler, içerikleri başlık, paragraf, bağlantı, resim ve diğer öğeler gibi belirli bileşenlerle tanımlar. HTML belgesi bir dizi etiket ve içerikten oluşur.</P>    
+  <br>
+  <br>
+    <h4>HTML'NİN ÖNEMİ</h4>
+   <p>HTML, web'in temel yapı taşıdır. Web sayfalarının oluşturulmasında ve düzenlenmesinde kritik bir rol oynar. HTML'nin önemi şu şekillerde özetlenebilir:</p>     
+   <br> 
+    <br>
+    <h4>HTML İLE KODLAMA NASIL YAPILIR?</h4>
+   <p>HTML ile kodlama yapmak için temel olarak bir metin düzenleyici (Notepad, VS Code, Sublime Text vb.) kullanılır. HTML dosyaları .html veya .htm uzantısıyla kaydedilir. HTML kodları, açma ve kapama etiketleri arasında yazılır. Örneğin, bir başlık oluşturmak için ‹h1›Başlık‹/h1› etiketi kullanılır. HTML kodları web tarayıcıları tarafından yorumlanarak görsel bir formatta kullanıcıya sunulur.</p>
+   <br>
+    <br>
+    <h4>HTML yazarken dikkat edilmesi gereken önemli noktalar </h4>
+    <li>HTML etiketleri doğru şekilde açılıp kapatılmalıdır.</li>
+    <li>Etiketler doğru hiyerarşi içinde kullanılmalıdır.</li>  
+    <li>Doğru karakter kodlaması (UTF-8 gibi) kullanılmalıdır.</li>
+    <li>HTML5 standartlarına uyulmalıdır.</li> 
+    <li>Dosya uzantıları doğru kullanılmalıdır (.html veya .htm).</li>
+    <li>Tarayıcı uyumluluğu göz önünde bulundurulmalıdır.</li>
+    <li>Semantik HTML kullanımı tercih edilmelidir.</li>      
+    <br>
+    <br>  
+    <h4>SONUÇ</h4>
+    <p>HTML, web geliştirme sürecinin temel taşlarından biridir. Doğru ve etkili HTML kodlama, kullanıcı deneyimini artırır ve web sayfalarının düzgün çalışmasını sağlar. HTML'nin temel prensiplerine dikkat ederek, kaliteli ve erişilebilir web içerikleri oluşturmak mümkündür.</p>
+
+
+    
+    </body>
+    </html>
